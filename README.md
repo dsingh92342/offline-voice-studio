@@ -34,8 +34,8 @@ Piper neural voices and Windows SAPI5 run locally, and all post-processing (pitc
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/voice-studio.git
-cd voice-studio
+git clone https://github.com/<your-username>/offline-voice-studio.git
+cd offline-voice-studio
 
 python -m venv .venv
 # Windows
