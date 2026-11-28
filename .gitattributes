@@ -1,0 +1,6 @@
+# Normalize line endings so Windows checkouts don't churn diffs
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.wav binary
+*.onnx binary
